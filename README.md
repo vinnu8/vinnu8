@@ -16,12 +16,11 @@
 
 ---
 
-### 01 — ABOUT ME
+### ABOUT ME
 
-I'm Vineeta, co-founder at **KryvNexus Technologies** — an independent studio building privacy-first software across operating systems, VPNs, and local AI.
+I'm Vineeta, co-founder at **KryvNexus Technologies** an independent studio building privacy-first software across operating systems, VPNs, and local AI.
 
-Currently building **Krynara-OS** with the KryvNexus team while studying Computer Engineering at GRWP Tasgaon College. Previously completed a software development training internship at Sumago Company.
-
+Currently building **Krynara-OS** with the KryvNexus team while studying Computer Engineering at GRWP Tasgaon.
 ```python
 class Vineeta:
     role = "Co-founder · KryvNexus Technologies"
@@ -34,7 +33,7 @@ class Vineeta:
 
 ---
 
-### 02 — KRYVNEXUS TECHNOLOGIES
+### KRYVNEXUS TECHNOLOGIES
 
 An independent software studio building privacy-first software across OS, VPN, and local AI.
 
@@ -46,7 +45,7 @@ An independent software studio building privacy-first software across OS, VPN, a
 
 ---
 
-### 03 — PROJECTS
+### PROJECTS
 
 <table>
 <tr>
@@ -103,12 +102,12 @@ My path from JavaScript fundamentals to the MERN stack, built in public.
 
 ---
 
-### 05 — TECH STACK
+### TECH STACK
 
 **Languages**
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,javascript,python,mysql" alt="Java, JavaScript, Python, SQL" />
+<img src="https://skillicons.dev/icons?i=java,javascript,python,mysql,c,cpp" alt="Java, JavaScript, Python, SQL, C, C++" />
 </p>
 
 **Web · Backend · AI**
@@ -125,7 +124,7 @@ My path from JavaScript fundamentals to the MERN stack, built in public.
 
 ---
 
-### 06 — ACTIVITY
+### ACTIVITY
 
 <div align="center">
 
@@ -135,7 +134,7 @@ My path from JavaScript fundamentals to the MERN stack, built in public.
 
 ---
 
-### 07 — CONNECT
+### CONNECT
 
 <div align="center">
 
