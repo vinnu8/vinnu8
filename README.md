@@ -92,7 +92,7 @@ My path from JavaScript fundamentals to the MERN stack, built in public.
 
 ---
 
-### 04 — EXPERIENCE & EDUCATION
+### EXPERIENCE & EDUCATION
 
 | When | Role | Where |
 |:--|:--|:--|
