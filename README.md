@@ -80,11 +80,11 @@ Conversational product-recommendation chatbot for Shopify stores.
 </td>
 <td width="50%" valign="top">
 
-**04 / JavaScript → MERN** · *In progress*
+**04 / PulseCheck** · *Collaborative · In progress*
 
-`JavaScript` `React` `Node.js`
+`React` `Node.js` `Express.js` `MongoDB`
 
-My path from JavaScript fundamentals to the MERN stack, built in public.
+API monitoring platform that tracks endpoint health, uptime, and response times on configurable schedules.
 
 </td>
 </tr>
